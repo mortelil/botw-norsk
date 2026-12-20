@@ -22,8 +22,12 @@ python3 patcher/norsk.py "/sti/til/romfs"
 7. Sjekk at du nå har mods/Norsk/romfs/Pack/Bootup_USen.pack. Unngå dobbelt mappenavn. Aktiver Norsk i modmenyen, velg amerikansk engelsk og start på nytt.
 8. Åpne utstyrsmenyen og les en gjenstandsbeskrivelse. Se etter norsk tekst og riktige bokstaver. Ved problemer, slå av andre tekstmodder og prøv igjen.
 
+## Yuzu på PC
+
+Bruk samme Switch-versjon og uendrede spillfiler som beskrevet ovenfor. Følg trinn 3–5 for å lage språkpakken. Når verktøyet viser «Ferdig», høyreklikker du på spillet i Yuzu og velger Open Mod Data Location. Kopier hele mappa Norsk fra lokalt dit. Sjekk at stien under denne mappa er Norsk/romfs/Pack/Bootup_USen.pack. Aktiver Norsk under spillets tillegg og velg amerikansk engelsk. Start spillet på nytt.
+
 ## Fjern oversettelsen
 
-Lukk spillet og flytt Norsk ut av mods. Start spillet på nytt.
+Lukk spillet og flytt Norsk ut av modmappa. Start spillet på nytt.
 
 [Hjelp og konflikter](https://github.com/mortelil/botw-norsk/blob/main/docs/FEILSOKING.md)
