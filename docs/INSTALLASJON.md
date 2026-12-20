@@ -1,33 +1,35 @@
-# Installer norsk i The Legend of Zelda: Breath of the Wild
+# Installer norsk i Breath of the Wild
 
-Bruk Savage Wind · Switch 1.9.0. Denne pakken passer ikke til Wii U eller Cemu.
+v0.2.0 har to ferdigbygde ZIP-pakker. Ingen Python er nødvendig. Begge erstatter **EUen / English (UK)**. Bruk egen spillkopi, lukk spillet og slå av gammel norsk USen-mod og andre tekstmodder før installasjon.
 
-## Før du begynner
+## Switch / Yuzu / Savage Wind
 
-Bruk din egen lovlig anskaffede spillkopi. Du trenger Python 3.10 eller nyere. Sjekk i terminalen med `python3 --version`. På SteamOS kan du bruke skrivebordsmodus og en terminal i et Linux-miljø som har tilgang til spillmappa.
+Bruk `BOTW-Norsk-Switch-EUen-v0.2.0.zip`, bygget fra **Switch 1.9.0**.
 
-## Lag modden
+1. I Yuzu: Høyreklikk BOTW og velg **Open Mod Data Location**. I Savage Wind: åpne modmappen for BOTW.
+2. Pakk ut ZIP-en der. Stien skal bli `Norsk/romfs/Pack/Bootup_EUen.pack` uten en ekstra ZIP-mappe rundt `Norsk`.
+3. Aktiver **Norsk** i spillets mod-/tilleggsinnstillinger.
+4. Velg **English (UK)**. Bruk europeisk region dersom kjøremiljøet skiller språk og region. Start spillet på nytt.
 
-1. Lukk spillet. Last ned `BOTW-Norsk-v0.1.0.zip` og `SHA256SUMS.txt` fra https://github.com/mortelil/botw-norsk/releases/latest. Velg den navngitte ZIP-fila under utgivelsen.
-2. Åpne en terminal i nedlastingsmappa og kjør `sha256sum -c SHA256SUMS.txt`. Fortsett bare ved godkjent kontroll.
-3. Pakk ut ZIP-fila i en ny, skrivbar mappe. Åpne mappa med `LESMEG.txt` i terminalen.
-4. Finn spillets `romfs`-mappe. Mappa må inneholde den uendrede fila `Pack/Bootup_USen.pack`.
-5. Bytt ut eksempelstien i kommandoen under med stien til denne mappa. Behold anførselstegnene.
+På fysisk Switch med et eksisterende Atmosphere-oppsett: Kopier innholdet i `Norsk/romfs` til `atmosphere/contents/01007EF00011E000/romfs/` på SD-kortet. Velg engelsk og europeisk region. Dette er ikke testet på konsoll.
 
-```sh
-python3 patcher/norsk.py "/sti/til/romfs"
-```
+## Wii U / Cemu – EU, 1.5.0 (v208)
 
-6. Vent til terminalen viser «Ferdig». Originalene blir bare lest. Kopier hele mappa `Norsk` fra `lokalt` til kjøremiljøets mods-mappe. Ved standardoppsettet som ble undersøkt, ligger `mods` ved siden av Savage Wind-AppImage-fila.
-7. Sjekk at du nå har `mods/Norsk/romfs/Pack/Bootup_USen.pack`. Unngå dobbelt mappenavn. Aktiver Norsk i modmenyen, velg amerikansk engelsk og start på nytt.
-8. Åpne utstyrsmenyen og les en gjenstandsbeskrivelse. Se etter norsk tekst og riktige bokstaver. Ved problemer, slå av andre tekstmodder og prøv igjen.
+Bruk `BOTW-Norsk-WiiU-Cemu-EUen-v0.2.0.zip`.
 
-## Yuzu på PC
+Bygget fra den leverte EU-engelske oppdateringsfila for **1.5.0 (v208)**. Arkivet inneholder også DLC-tekster, men pakken installerer ikke DLC eller spilloppdateringen. Modden er ikke prøvekjørt i spillet.
 
-Bruk samme Switch-versjon og uendrede spillfiler som beskrevet ovenfor. Følg trinn 3–5 for å lage språkpakken. Når verktøyet viser «Ferdig», høyreklikker du på spillet i Yuzu og velger **Open Mod Data Location**. Kopier hele mappa `Norsk` fra `lokalt` dit. Sjekk at stien under denne mappa er `Norsk/romfs/Pack/Bootup_USen.pack`. Aktiver Norsk under spillets tillegg og velg amerikansk engelsk. Start spillet på nytt.
+1. Åpne Cemus `graphicPacks`-mappe (ikke `downloadedGraphicPacks`).
+2. Pakk ut ZIP-en der. Du skal få `Norsk/rules.txt` og `Norsk/content/Pack/Bootup_EUen.pack`.
+3. Åpne **Options → Graphic packs → The Legend of Zelda: Breath of the Wild → Mods** og aktiver **Norsk (EUen)**.
+4. Bruk europeisk spillutgave (tittel-ID `00050000101C9500`) og engelsk konsollspråk. Start spillet på nytt.
 
-## Fjern oversettelsen
+På fysisk Wii U med eksisterende SDCafiine-oppsett: Kopier `content` fra `Norsk` til `wiiu/sdcafiine/00050000101C9500/Norsk/` på SD-kortet. Velg Norsk i SDCafiine. `rules.txt` er bare for Cemu. Konsollinstallasjonen er ikke testet. [SDCafiines mappeoppsett](https://github.com/wiiu-env/sdcafiine_plugin/blob/main/README.md).
 
-Lukk spillet og flytt `Norsk` ut av modmappa. Start spillet på nytt.
+## Kontroller og fjern
 
-[Hjelp og konflikter](https://github.com/mortelil/botw-norsk/blob/main/docs/FEILSOKING.md)
+Kontroller at meny, gjenstandsbeskrivelse og dialog er på norsk, og at æ, ø, å, knappeikoner og valg vises riktig. Arkivkontroll erstatter ikke en spilltest.
+
+ZIP-filene kan kontrolleres med `SHA256SUMS.txt` (på Linux: `sha256sum -c SHA256SUMS.txt` fra mappen med begge ZIP-er).
+
+I emulator: Slå av modden eller fjern `Norsk`-mappen. På konsoll: Fjern bare denne moddens filer, ikke andre modder.

@@ -1,25 +1,44 @@
 # Bygging og kontroll
 
-Kjør fra prosjektroten med Python 3.10 eller nyere. Bruk UTF-8. Begge kontrollene under kan kjøres uten spillfiler.
+Spilleren installerer ferdige ZIP-er. Denne veiledningen er for vedlikeholderen, med Python 3.10 eller nyere.
+
+## Kontroller uten spillfiler
 
 ```sh
 python3 patcher/norsk.py
 python3 tools/utgave.py
+python3 -m unittest discover -s tests -v
 ```
 
-Den første kontrollerer blant annet unike nøkler, UTF-8, markørrekkefølge og et SHA-256-avtrykk av alle filnavn, ID-er og antall markører. Den andre sammenligner [statistikken](STATUS.md) med kildene. Retting av tekst krever ingen endring i skjemaet. Ved ny spillversjon må vedlikeholderen gjennomgå ID-er, koder og filkontroller på nytt.
+De to første kontrollene gjelder felles oversettelser og deres opprinnelige USen-statistikk. `patcher/norsk.py` er fortsatt den eldre USen-patcheren. `tools/utgave.py --pakke` henviser nå til EUen-byggeverktøyet, slik at gamle patcherpakker ikke får nye installasjonsinstruksjoner ved en feil. Bruk verktøyet under for ferdige EUen-installasjonspakker.
 
-## Lokal referanse og spilltest
+## Bygg begge ferdige EUen-pakker
 
 ```sh
-python3 patcher/norsk.py "/sti/til/romfs" --referanse
-python3 patcher/norsk.py "/sti/til/romfs"
+python3 tools/bygg_euen.py \
+  --switch-pack "/sti/til/switch/Pack/Bootup_EUen.pack" \
+  --wiiu-pack "/sti/til/wiiu/Bootup_EUen.pack"
 ```
 
-Første kommando er valgfri. Den lager lesbare originaltekster i `lokalt/en` med samme ressurser og ID-er. Andre kommando henter kontrollkodene fra spillet, erstatter de valgte oppføringene, pakker og leser resultatet tilbake. Se [installasjon](INSTALLASJON.md) for test i spillet. Bruk en ny mappe for hvert bygg. Del aldri innholdet i `lokalt`.
+Resultatet legges i `dist/v0.2.0/`: to ZIP-er, `SHA256SUMS.txt` og en kontrollrapport per plattform. Utmappen må ikke finnes fra før. Velg en ny mappe med `--output` ved ny bygging. Originalfilene leses, men endres ikke. En mislykket bygging etterlater ikke en halvferdig utgivelsesmappe.
 
-## Utgivelse
+Bare de to gjennomgåtte originalfilene godtas, med SHA-256-avtrykk i `SOURCES` i byggeprogrammet. Switch-fila er fra 1.9.0. Wii U-fila kommer fra oppdateringsmappen som ble levert for brukerens Cemu-spill med versjon **208 / 1.5.0**. Den tidligere løse Wii U-fila godtas ikke.
 
-Oppdater versjon i verktøyet, dokumentasjonen og endringsloggen. Kjør `python3 tools/utgave.py --status`, les gjennom endringene og kjør `python3 tools/utgave.py --pakke` i en ren kopi. ZIP og SHA256SUMS.txt skrives i `dist`. Bare filene i pakkelista tas med. Kontroller med `sha256sum -c SHA256SUMS.txt` i den mappa, pakk ut og prøvebygg på nytt. Opprett utgivelsen manuelt fra den testede commit-en.
+Bygget kontrollerer:
 
-Bare kontroll uten spillfiler egner seg for offentlig CI. Hold lokal referanse, generert mod og alle originalressurser utenfor automatiserte opplastinger.
+- SARC/MSBT-byteorden, UTF-16 og gjenlesing av alle originaltekster.
+- Tekst-ID-er, ordnet markørsekvens og byteidentiske kontrollkoder fra målarkivet.
+- At uoversatte tekster og andre MSBT-seksjoner bevares.
+- At alle 26 939 Switch-oppføringer eller 26 695 Wii U-oppføringer brukes. De 244 kildetekstene uten Wii U-motstykke listes i rapporten; eksakt originalavtrykk og oversettelsesskjema låser ID-settet.
+- SARC/Yaz0-gjenlesing og at meldingsarkivet ikke vokser, slik at bygg ikke øker det eksisterende arkivets størrelsesbehov uten gjennomgang av ressurstabellen.
+- ZIP-innhold, CRC og byteidentisk gjenlesing, samt sjekksummer.
+
+Switch UK og US har identiske kontrollkoder i de gjennomgåtte originalene. Wii U-oppdateringen har samme antall og typer kontrollkoder for alle felles oversatte ID-er. Parametre kan være plattformavhengige: bygget henter alltid kontrollkodene fra sin egen originalfil. Ingen særskilte teksttilpasninger trengs for de to støttede filene.
+
+Kontrollrapportene oppgir hvilke oversettelses-ID-er som ikke finnes i Wii U-kilden. Ikke kall dette manglende oversettelse i den konkrete originalfila: en del av tekstene tilhører andre versjoner eller plattformer.
+
+## Før utgivelse
+
+Prøvekjør begge pakker i riktig spillutgave og språk. Sjekk dialogvalg, prisvariabler, menyer, knappeikoner, filmtekster, æ/ø/å og lange tekster. For Wii U testes med oppdatering 1.5.0 (v208), og eventuell DLC må testes separat. Ikke merk utgaven som spilltestet før dette er gjort.
+
+Hold lokale spillfiler og kontrollreferanser utenfor Git. ZIP-er i `dist` er eksplisitte utgivelsesartefakter og skal ikke automatisk lastes opp av tester eller CI.

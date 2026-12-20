@@ -2,10 +2,9 @@
 import sys
 from pathlib import Path
 from collections import Counter
-from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'patcher'))
-from norsk import ROOT, NB, GAME, validate, digest
+from norsk import ROOT, validate
 
 VERSION = '0.1.0'
 texts, totals = validate()
@@ -26,21 +25,4 @@ if '--status' in sys.argv:
 if (ROOT/'docs/STATUS.md').read_text(encoding='utf8') != status:
     sys.exit('Kjør med --status for å oppdatere statistikken.')
 if '--pakke' in sys.argv:
-    out = ROOT / 'dist'
-    out.mkdir(exist_ok=True)
-    dest = out / f'{GAME.upper()}-Norsk-v{VERSION}.zip'
-    names = ['LESMEG.txt','RIGHTS.md','patcher/norsk.py','patcher/formatarkiv.py','patcher/kontroll.json']
-    names += ['translations/nb-NO/'+key for key in sorted(texts)]
-    with ZipFile(dest,'x') as z:
-        for name in names:
-            f = ROOT / name
-            if f.is_symlink() or ROOT not in f.resolve().parents:
-                sys.exit('Ugyldig filbane')
-            z.writestr(ZipInfo(name), f.read_bytes(), compress_type=ZIP_DEFLATED)
-    with ZipFile(dest) as z:
-        assert z.testzip() is None and z.namelist() == names
-        for name in names:
-            assert z.read(name) == (ROOT/name).read_bytes()
-    with (out/'SHA256SUMS.txt').open('x') as f:
-        print(digest(dest.read_bytes()), ' ', dest.name, sep='', file=f)
-    print(dest.name)
+    sys.exit('Ferdige EUen-pakker bygges med tools/bygg_euen.py --switch-pack FIL --wiiu-pack FIL. Se docs/BYGGING.md.')

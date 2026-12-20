@@ -1,11 +1,23 @@
-# Breath of the Wild på bokmål · v0.1.0
+# Breath of the Wild på bokmål · v0.2.0
 
-Første testutgave med norsk dialog, menyer, kart og oppdrag. 26 939 av 31 117 tekstfelt er endret (86,57 %). 4 178 bruker originalen. Språkfeil og feil i tekstbredde eller knappevisning kan forekomme.
+[Last ned v0.2.0](https://github.com/mortelil/botw-norsk/releases/tag/v0.2.0) med to ferdigbygde EUen-pakker. Ingen Python eller byggekommandoer er nødvendig for spilleren.
 
-Bygg kontrollert med Breath of the Wild 1.9.0 for Nintendo Switch og filene fra Savage Wind 0.7.1-beta.1 nightly i et Linux-miljø på SteamOS. Selve spillet er ikke prøvekjørt med denne utgaven. Wii U, Cemu og direkte installasjon på Switch er ikke støttet her. Arkivet inneholder EX-tekster. Ingen DLC følger med, og tilleggene er ikke testet separat.
+## Switch / Yuzu / Savage Wind
 
-Last ned ZIP-fila nedenfor og kontroller den med SHA256SUMS.txt. Du trenger Python 3.10 eller nyere.
+`BOTW-Norsk-Switch-EUen-v0.2.0.zip` inneholder `Norsk/romfs/Pack/Bootup_EUen.pack`.
 
-Pakk ut `BOTW-Norsk-v0.1.0.zip`. Åpne en terminal i mappa med `patcher`. Kjør `python3 patcher/norsk.py "/sti/til/romfs"` med din egen sti. Kopier deretter `lokalt/Norsk` til modsmappa, aktiver Norsk og velg amerikansk engelsk (USen). Start spillet på nytt.
+Bygget fra Switch **1.9.0**, med **26 939** norske oppføringer og **4 178** uendrede originaloppføringer. Alle oversatte ID-er finnes i UK-arkivet, og UK/US-kontrollkodene er identiske. Det ukomprimerte meldingsarkivet går fra 6 554 792 til 6 301 352 byte.
 
-[Detaljert installasjon](https://github.com/mortelil/botw-norsk/blob/v0.1.0/docs/INSTALLASJON.md) · [Rapporter feil](https://github.com/mortelil/botw-norsk/issues/new/choose)
+## Wii U / Cemu (EU), 1.5.0 (v208)
+
+`BOTW-Norsk-WiiU-Cemu-EUen-v0.2.0.zip` inneholder `Norsk/content/Pack/Bootup_EUen.pack` og Cemu-definisjonen `Norsk/rules.txt`.
+
+Bygget med **26 695** norske oppføringer fra levert oppdateringsfil for **1.5.0 (v208)**. **3 035** originaloppføringer forblir uendret. **244** oppføringer fra oversettelseskilden finnes ikke i denne Wii U-fila, blant annet nyere plattform- og grensesnittstekster. Ingen særskilte teksttilpasninger trengs. Det ukomprimerte meldingsarkivet går fra 6 478 648 til 6 225 080 byte.
+
+Arkivet inneholder DLC-tekster. Ingen spilloppdatering eller DLC følger med, og DLC er ikke prøvekjørt med modden. [Cemus versjonsoversikt](https://wiki.cemu.info/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild_Versions) bekrefter at v208 tilsvarer 1.5.0.
+
+## Validering og begrensninger
+
+Begge pakker er kontrollert for tekst-ID-er, kontrollkoder, UTF-16, arkivgjenlesing og ZIP-innhold. Uendrede tekster og metadata bevares. Ingen av pakkene er prøvekjørt i spillet. Tekstbredde, knappevisning, filmtekster og faktisk lasting må verifiseres i emulator eller på konsoll før en stabil utgivelse.
+
+[Installasjon](INSTALLASJON.md) · [Bygging](BYGGING.md)
