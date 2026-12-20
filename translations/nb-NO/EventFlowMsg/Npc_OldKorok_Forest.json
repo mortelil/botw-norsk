@@ -1,0 +1,11 @@
+{
+  "0000": "Våpenlager.",
+  "0001": "Buelager.",
+  "0002": "Skjoldlager.",
+  "0003": "Det går bra.",
+  "talk00": "⟦1⟧⟦2⟧Shalaka?!\n\n\n⟦3⟧⟦4⟧Der er du igjen!\n\n\n⟦5⟧Jeg prøver å komme meg tilbake til\nKorokskogen, men jeg har gått meg vill\n...",
+  "talk03": "⟦1⟧Folkene på stallen sier at vi er på\ngrensen⟦2⟧ mellom ⟦3⟧Eldin-regionen⟦4⟧ og ⟦5⟧Store\nHyruleskog⟦6⟧. ⟦7⟧... Shaka! ⟦8⟧Da må Korokskogen\nvære ⟦9⟧like i nærheten⟦10⟧!\n\n⟦11⟧Men når jeg først er her, ⟦12⟧kan jeg like\ngjerne hvile litt.\n\n⟦13⟧Å, vent litt ...",
+  "talk01": "⟦1⟧*sniff sniff*⟦2⟧ Den lukten kjenner jeg\nhvor som helst ... ⟦3⟧Det er et ⟦4⟧korokfrø⟦5⟧!\n⟦6⟧Du har samlet⟦7⟧ et ⟦8⟧korokfrø⟦9⟧ fra skogens\nbarn, ikke sant?!\n\nGir du meg ⟦10⟧korokfrø⟦11⟧,⟦12⟧ utvider jeg en av\n⟦13⟧beholdningene dine⟦14⟧! Hvilken ⟦15⟧beholdning⟦16⟧\nvil du utvide?⟦17⟧",
+  "talk02": "⟦1⟧*sniff sniff*⟦2⟧\n\n\n⟦3⟧Å, nei ...⟦4⟧ Du har vel ikke med deg noen\n⟦5⟧korokfrø⟦6⟧⟦7⟧?\n\n⟦8⟧Kom igjen, gutt!⟦9⟧ Finn noen⟦10⟧ ⟦11⟧korokfrø⟦12⟧!\nSkogens barn gjemmer seg overalt. ♪Kom\nmed noen, så gjør jeg ⟦13⟧beholdningen din⟦14⟧\nstørre!♪",
+  "talk04": "⟦1⟧Å, jeg tror jeg husker⟦2⟧ veien tilbake til\nKorokskogen!\n\n⟦3⟧Og alt er takket være deg!⟦4⟧ Denne gangen\nskal jeg helt sikkert finne hjem til\nKorokskogen! Vi ses der, i Korokskogen!"
+}

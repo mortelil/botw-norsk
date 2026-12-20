@@ -1,0 +1,19 @@
+{
+  "T_IbutsuControl_00": "Styr gudebeistet",
+  "T_IconInfoElectric_01": "Åpen krets",
+  "T_IconInfoElectric_00": "Lukket krets",
+  "T_IconInfoPlayer_00": "Gjeldende posisjon",
+  "T_IconInfoDevice_01": "Hovedkontrollenhet",
+  "T_IconInfoGanon_00": "Katastrofen Ganon",
+  "0000": "Roter 90 grader",
+  "0001": "Vipp 90 grader",
+  "0002": "Vipp",
+  "0003": "Flytt snabelen",
+  "0004": "Utfør",
+  "0005": "Tilbake",
+  "0006": "Bytt rotasjonsretning",
+  "Pa_SensorIcon_00-T_Off_00": "Av",
+  "Pa_SensorIcon_00-T_SensorOn_00": "Helligdom",
+  "Pa_SensorIcon_00-T_Ancient_00": "Sheikahsensoren",
+  "Pa_SensorBox_00-T_SensorTitle_00": "Velg søkemål."
+}

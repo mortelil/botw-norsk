@@ -1,0 +1,17 @@
+{
+  "talk00": "⟦1⟧Hva er det?⟦2⟧ Er du klar til å fortsette?⟦3⟧",
+  "0000": "La oss gå.",
+  "0001": "Jeg må forberede meg.",
+  "0002": "Tilbake til Flygebanen.",
+  "0003": "La oss gå tilbake.",
+  "0004": "La oss fortsette.",
+  "talk01": "⟦1⟧Greit, la oss fortsette!⟦2⟧ Få satt de\n⟦3⟧kanonene⟦4⟧ ut av spill!",
+  "talk02": "⟦1⟧Oppfattet! ⟦2⟧Vær forsiktig.",
+  "talk03": "⟦1⟧… Forstått.⟦2⟧ La oss vende tilbake til\nbakken en stund.",
+  "talk04": "⟦1⟧Er du klar til å fortsette?⟦2⟧",
+  "talk05": "⟦1⟧Hei, hva er det nå? ⟦2⟧Vil du virkelig tilbake?⟦3⟧",
+  "talk06": "⟦1⟧Så …⟦2⟧er du klar til å fortsette?⟦3⟧",
+  "talk08": "⟦1⟧Været er visst ikke på vår side …⟦2⟧ Har du\nordnet ⟦3⟧kuldebeskyttelse⟦4⟧?⟦5⟧",
+  "talk10": "⟦1⟧⟦2⟧⟦3⟧Er du tom for ⟦4⟧buer⟦5⟧?!⟦6⟧\nLa oss dra tilbake foreløpig.",
+  "talk11": "⟦1⟧⟦2⟧⟦3⟧Er du tom for ⟦4⟧bombe­piler⟦5⟧?!⟦6⟧\nLa oss dra tilbake foreløpig."
+}

@@ -1,0 +1,12 @@
+{
+  "Npc_Kokiri007_FirstTalk000": "⟦1⟧Det er …⟦2⟧det er …⟦3⟧det er …⟦4⟧\nDET ER HERR HELT!\n\n⟦5⟧HURRAAAA! Herr helt kom for å besøke oss\ni skogen! ⟦6⟧Hvorfor tok det så lang tid?!",
+  "Npc_Kokiri007_FirstTalk001": "⟦1⟧⟦2⟧Sverdet ditt ⟦3⟧er rett der borte, herr\nhelt. Vær så god!",
+  "Npc_Kokiri007_Before_Talk000": "⟦1⟧Hvordan går det, herr helt? Jeg har det\nkjempebra! Jeg kan rope på deg om jeg\nser monstre i nærheten, greit?",
+  "Npc_Kokiri007_Before_Talk001": "⟦1⟧Hm … Hestu har ikke kommet hjem ennå.\n\n⟦2⟧Har du møtt Hestu, herr helt?\n\nHan dro for å lete etter korokfrø, men\ndet er lenge siden nå. Jeg tror han sa\nat han skulle til Kakariko landsby\nførst.\n\n⟦3⟧Hestu går lett vill,⟦4⟧ så han kan være\nhvor som helst.\n\n⟦5⟧Treffer du ham, må du be ham komme hjem\nsnart!",
+  "Npc_Kokiri007_Before_Talk100": "⟦1⟧Dukker det opp monstre, regner jeg med\nat du redder meg, herr helt!",
+  "Npc_Kokiri007_Before_Talk003": "⟦1⟧Herr helt! Treffer du Hestu, må du be\nham komme hjem snart!\n\nHan sa han skulle til Kakariko landsby,\nmen han er veldig flink til å gå seg\nvill.",
+  "Npc_Kokiri007_Before_Talk002": "⟦1⟧Dukker det opp monstre, regner jeg med\nat du redder meg, herr helt!",
+  "Npc_Kokiri007_Before_Talk004": "⟦1⟧Hei, herr helt! Har du sett vennen min\n⟦2⟧Hestu⟦3⟧ noe sted?\n\nHan dro for å lete etter korokfrø, men\nhan har vært borte en stund nå. Jeg tror\nhan sa at han skulle til et sted som\nheter Kakariko landsby først …\n\n⟦4⟧Men Hestu er virkelig flink til å gå seg\nvill, så han kan være hvor som helst.\n\n⟦5⟧Finner du ham, må du be ham komme hjem\nsnart!",
+  "Npc_Kokiri007_Talk000": "⟦1⟧Lurer på om ⟦2⟧blåharer⟦3⟧ glitrer fordi de er\nså fulle av rupier …\n\n⟦4⟧Hvor fikk de alle rupiene fra,\nforresten? Er det de som lager alle\nrupiene i verden?",
+  "LookPicture": "⟦1⟧V-⟦2⟧v-⟦3⟧vent litt!⟦4⟧⟦5⟧Er det en ekte ⟦6⟧blåhare⟦7⟧?!"
+}

@@ -1,0 +1,19 @@
+{
+  "Npc_oasis042_003": "⟦1⟧Sav’otta!⟦2⟧",
+  "Npc_oasis042_004": "⟦1⟧Sav’aaq!⟦2⟧",
+  "Npc_oasis042_005": "⟦1⟧Sav’saaba!⟦2⟧",
+  "Npc_oasis042_001": "⟦1⟧Hva gjør du her, utenforstående?! Dette\ner kasernen til gerudo-soldatene!\n\nVi er i høyeste beredskap nå. Vil du se\ndeg omkring, får du heller ta en tur på\nmarkedet!⟦2⟧",
+  "0000": "Hva skjedde?",
+  "0001": "Forstått.",
+  "talk00": "⟦1⟧Jo, ser du …\n\n\n⟦2⟧Vent, hvorfor skulle jeg fortelle en\nutenforstående som deg om viktige saker\nsom angår folkets sikkerhet?! ⟦3⟧Hadde du\nhatt tillatelse fra ⟦4⟧kaptein Teake⟦5⟧, ville\nsaken vært en annen …",
+  "talk05": "⟦1⟧Har du forstått det, får du skynde deg\nav sted!",
+  "talk02": "⟦1⟧Du burde bruke belønningen du fikk i\nsted, og nyte alt byen vår har å by på.",
+  "talk03": "⟦1⟧Jeg avfeide deg kanskje litt for raskt i\nsted. Du har mange lovende egenskaper …",
+  "talk04": "⟦1⟧Barta fortalte meg hvor hjelpsom du har\nvært.\n\nLikevel … Selv om tyvene er beseiret,\nhar vi ikke råd til å senke garden et\neneste øyeblikk. Vi må sørge for at noe\nslikt tyveri aldri, aldri skjer igjen!",
+  "Raimei_CK_001": "⟦1⟧Oi!⟦2⟧ Er ikke det ⟦3⟧lynkjelmen⟦4⟧?! Jeg trodde\nden bare var for høvdingen …\n\n⟦5⟧Hrmf …⟦6⟧ Hadde det ikke vært for de andre,\nville jeg vært den som sporet opp tyvene\nog tilbrakte tid med høvdingen. ⟦7⟧Selv om\n…⟦8⟧ Jeg har jobbet med alle sammen ganske\nlenge, og først nå har jeg skjønt det …\nJo dårligere jeg gjør jobben min, desto\nmer tar de andre seg av meg. Og det\nliker jeg jo litt. ⟦9⟧Men det får meg ikke\nakkurat til å se bra ut, så opprykk kan\njeg se langt etter så lenge de er her,\nsav’orq.",
+  "TerrorSword": "Ro deg ned!",
+  "TerrorBomb": "Å! Hva?!",
+  "TerrorArrow": "S-slutt med det!",
+  "TerrorExplosion": "Nvaaaa!",
+  "TerrorFire": "S-stopp!"
+}

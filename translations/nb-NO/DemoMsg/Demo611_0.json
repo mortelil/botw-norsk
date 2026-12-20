@@ -1,0 +1,13 @@
+{
+  "Npc_DungeonPriest_Zo_talk000": "Din oppfinnsomhet da du overvant denne\nprøven, vitner om en helts løfte.\n\nI gudinnen Hylias navn gir jeg deg denne\ngaven … Rutas emblem.",
+  "Npc_DungeonPriest_Ri_talk000": "Din oppfinnsomhet da du overvant denne\nprøven, vitner om en helts løfte.\n\nI gudinnen Hylias navn gir jeg deg denne\ngaven … Medohs emblem.",
+  "Npc_DungeonPriest_Go_talk000": "Din oppfinnsomhet da du overvant denne\nprøven, vitner om en helts løfte.\n\nI gudinnen Hylias navn gir jeg deg denne\ngaven … Rudanias emblem.",
+  "Npc_DungeonPriest_Ge_talk000": "Din oppfinnsomhet da du overvant denne\nprøven, vitner om en helts løfte.\n\nI gudinnen Hylias navn gir jeg deg denne\ngaven … Naboris’ emblem.",
+  "Npc_DungeonPriest_talk000": "Samle tre emblemer for å åpne veien til\nen ny utfordring.",
+  "Npc_DungeonPriest_talk001": "To gjenstår …",
+  "Npc_DungeonPriest_talk002": "Ett gjenstår …",
+  "Npc_DungeonPriest_Zo_talk003": "Nå som du har samlet tre emblemer, må du\ndra til gudebeistet Vah\nRuta …",
+  "Npc_DungeonPriest_Ri_talk003": "Nå som du har samlet tre emblemer, må du\ndra til gudebeistet Vah\nMedoh …",
+  "Npc_DungeonPriest_Go_talk003": "Nå som du har samlet tre emblemer, må du\ndra til gudebeistet Vah\nRudania …",
+  "Npc_DungeonPriest_Ge_talk003": "Nå som du har samlet tre emblemer, må du\ndra til gudebeistet Vah\nNaboris …"
+}

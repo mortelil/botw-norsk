@@ -1,0 +1,9 @@
+{
+  "QL_SunazarashiRace_Name": "Den ubeseirede mesteren",
+  "QL_SunazarashiRace_Desc": "Du har bestemt deg for å utfordre Tali,\nverdensmesteren i sandselløp!\n\nSlår du banerekorden, åpner visst veien\nseg til en helligdom. Rekorden hennes er\npå ⟦1⟧1 minutt og 30 sekunder⟦2⟧.\n\nDet blir ingen enkel sak.",
+  "QL_SunazarashiRace_Step1": "Du har utfordret Tali, verdensmesteren i\nsandselløp. Det blir ikke lett å slå\nrekorden hennes på ⟦1⟧1 minutt og 30\nsekunder⟦2⟧.\n\nMen det er eneste måte å åpne\nhelligdommen på, så prøv igjen!",
+  "QL_SunazarashiRace_Step2": "Du slo Talis rekord i sandselløp!\n\nSom bevis på seieren fikk du en\n⟦1⟧edelstein⟦2⟧! Hva skjer hvis du\nlegger ⟦3⟧edelsteinen⟦4⟧ på sokkelen?",
+  "QL_SunazarashiRace_IfGetOff": "Du slo Talis rekord i sandselløp!\n\nSom bevis på seieren fikk du en\n⟦1⟧edelstein⟦2⟧! Hva skjer hvis du\nlegger ⟦3⟧edelsteinen⟦4⟧ på sokkelen?",
+  "QL_SunazarashiRace_Step3": "Du slo Talis rekord i sandselløp!\n\nSom bevis på seieren fikk du en\n⟦1⟧edelstein⟦2⟧! Hva skjer hvis du\nlegger ⟦3⟧edelsteinen⟦4⟧ på sokkelen?",
+  "QL_SunazarashiRace_Finish": "Da du la edelsteinen på sokkelen, kom en\nhelligdom til syne!\n\nNå kan du også ⟦1⟧delta⟦2⟧ i sandselløp\nnår du vil. Prøv å sette ny rekord!"
+}

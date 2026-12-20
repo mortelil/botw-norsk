@@ -1,0 +1,14 @@
+{
+  "QL_Wind_Relic_Name": "Gudebeistet Vah Medoh",
+  "QL_Wind_Relic_Desc": "Kaneli, den eldste i Ritolandsbyen, vil\nat du skal hjelpe en av landsbyens\nsoldater, Teba. Du sa ja, men først må\ndu finne ham.\n\nKanskje kona hans, ⟦1⟧Saki⟦2⟧, vet hvor\nhan er. Spør deg for i Ritolandsbyen.",
+  "QL_Wind_Relic_Saki": "Du fant Saki og spurte hvor Teba hadde\ndratt. Han satte visst kursen mot\nFlygebanen.\n\nLet etter Teba på ⟦1⟧Flygebanen⟦2⟧.",
+  "QL_Wind_Relic_Step1": "Du fant Teba på Flygebanen, men han\nnekter å dra tilbake til landsbyen før\ngudebeistet Vah Medoh har roet seg.\n\nHan har tenkt å stanse gudebeistet på\negen hånd. Du bør nok hjelpe ham.",
+  "QL_Wind_Relic_Parashawl": "Teba slipper deg ikke i nærheten av\ngudebeistet Vah Medoh før du i det\nminste klarer å treffe blinkene på\nFlygebanen.\n\nFang en oppvind med glideskjermen, så\nløftes du høyt til værs. Bruk teknikken\ntil å skyte i stykker ⟦1⟧fem blinker⟦2⟧\nmed pil og bue før tiden går ut. Vis\nTeba hva du kan!",
+  "QL_Wind_Relic_ParashawlPlaying": "Du viste hva du duger til ved å treffe\nblinkene på Flygebanen.\n\nI kampen mot gudebeistet Vah Medoh skal\nTeba trekke til seg ilden, så du kan\nkonsentrere deg om å ødelegge kanonene.\n\nTeba skal fly deg opp til Vah Medoh.",
+  "QL_Wind_Relic_ParashawlFinished": "Du viste hva du duger til ved å treffe\nblinkene på Flygebanen.\n\nI kampen mot gudebeistet Vah Medoh skal\nTeba trekke til seg ilden, så du kan\nkonsentrere deg om å ødelegge kanonene.\n\nTeba skal fly deg opp til Vah Medoh.",
+  "QL_Wind_Relic_Battle": "Kampen mot gudebeistet Vah Medoh er i\ngang!\n\nBruk glideskjermen til å komme høyt nok\nopp til å få god oversikt. Ødelegg alle\n⟦1⟧kanonene⟦2⟧ med bombepiler.\n\nPass på! Kommer du for nær, treffer du\nbarrieren rundt gudebeistet.",
+  "QL_Wind_Relic_BattlePlaying": "Du ødela alle kanonene til gudebeistet\nVah Medoh og landet på ryggen av det.\nMen Teba ble skadet og måtte trekke seg\ntilbake.\n\nDu må fullføre det dere begynte på. Gå\ninn i ⟦1⟧gudebeistet Vah Medoh⟦2⟧ på\negen hånd og stans det en gang for alle!",
+  "QL_Wind_Relic_BattleFinished": "Du ødela alle kanonene til gudebeistet\nVah Medoh og landet på ryggen av det.\nMen Teba ble skadet og måtte trekke seg\ntilbake.\n\nDu må fullføre det dere begynte på. Gå\ninn i ⟦1⟧gudebeistet Vah Medoh⟦2⟧ på\negen hånd og stans det en gang for alle!",
+  "QL_Wind_Relic_Dungeon": "Du beseiret Vindsvøpen Ganon, som hadde\ntatt bolig i gudebeistet Vah Medoh.\n\nGudebeistet har tatt oppstilling på det\nhøyeste punktet i Ritolandsbyen. Teba\nser også ut til å ha kommet seg trygt\nhjem.\n\nFortell ⟦1⟧Kaneli⟦2⟧ hva som har skjedd.",
+  "QL_Wind_Relic_Finish": "Du fortalte Kaneli at gudebeistet Vah\nMedoh er seg selv igjen.\n\nSom lønn for strevet har du fått\nforkjemperen Revalis kraft, Revalis\nvindkast."
+}

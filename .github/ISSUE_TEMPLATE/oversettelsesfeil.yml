@@ -1,0 +1,48 @@
+name: Språkfeil
+description: Meld fra om en feil i Breath of the Wild på bokmål.
+body:
+  - type: markdown
+    attributes:
+      value: Ikke del spillfiler, originaltekst eller personopplysninger.
+  - type: textarea
+    id: felt0
+    attributes:
+      label: Sted i spillet
+    validations:
+      required: true
+  - type: textarea
+    id: felt1
+    attributes:
+      label: Figur eller gjenstand
+    validations:
+      required: false
+  - type: textarea
+    id: felt2
+    attributes:
+      label: Nåværende norsk tekst
+    validations:
+      required: true
+  - type: textarea
+    id: felt3
+    attributes:
+      label: Forslag til ny tekst
+    validations:
+      required: true
+  - type: textarea
+    id: felt4
+    attributes:
+      label: Begrunnelse
+    validations:
+      required: true
+  - type: textarea
+    id: felt5
+    attributes:
+      label: Tekst-ID hvis kjent
+    validations:
+      required: false
+  - type: textarea
+    id: felt6
+    attributes:
+      label: Oversettelsesversjon
+    validations:
+      required: true

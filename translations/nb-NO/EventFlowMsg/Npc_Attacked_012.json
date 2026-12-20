@@ -1,0 +1,20 @@
+{
+  "SavedLv1_00": "⟦1⟧Jeg kunne ha slått det uhyret! Virkelig!⟦2⟧\nJeg hadde nok bare en dårlig dag.⟦3⟧Nå vel,\nher er noe for bryderiet.",
+  "SavedLv1_01": "⟦1⟧Å, jeg var ikke i noen VIRKELIG fare.\n⟦2⟧Men det var vel vanskelig å se på\navstand.⟦3⟧ Takk likevel.",
+  "SavedLv2_00": "⟦1⟧Hmpf ... Nå får vi jo aldri vite om jeg\nkunne ha slått dem. ⟦2⟧Så strengt tatt\nreddet du meg vel.",
+  "SavedLv2_01": "⟦1⟧Du hje ... ⟦2⟧Du klarte deg bra der ute!⟦3⟧\nNei, nei.⟦4⟧ Du sku ...⟦5⟧lle til byen, tenker\njeg?⟦6⟧ Greit, greit. ⟦7⟧Du hjalp meg. ⟦8⟧Der. ⟦9⟧Nå\nsa jeg det.",
+  "SavedLv3_00": "⟦1⟧T-takk... ⟦2⟧Det monsteret var mer enn jeg\nhadde regnet med.⟦3⟧⟦4⟧Jeg er ingen nybegynner selv,\nmen du...⟦5⟧Vel, jeg tar av meg hatten for deg,\ngutt. ⟦6⟧Her, ta dette som takk for\nhjelpen.",
+  "SavedLv3_01": "⟦1⟧Jeg måtte bruke alt jeg hadde bare for å\nholde meg i live mot det uhyret, men du\nslo det som om det var en halmdukke.\n⟦2⟧Hvem du enn er, fortjener du dette mer\nenn jeg gjør!",
+  "Failed00": "⟦1⟧Jaja, jeg håper du likte å se meg dumme\nmeg ut. ⟦2⟧Hyggelig å kunne by på litt gratis\nunderholdning. ⟦3⟧Lær av mitt eksempel,\nreisende. Vær alltid på vakt langs disse\nveiene.",
+  "Failed01": "⟦1⟧Det er vel det jeg får for å være\nuforsiktig.⟦2⟧⟦3⟧Jeg var så opptatt av å se på\nfestningen at jeg ikke merket uhyret før\ndet var over meg.⟦4⟧ Pass på deg selv,\ngreit?",
+  "Atacked00": "⟦1⟧Monstre har ingenting her å gjøre!",
+  "Atacked01": "⟦1⟧Kom an, jeg tar deg imot!",
+  "Guardian00": "⟦1⟧En vokter?! På tide å stikke!",
+  "After00": "⟦1⟧Kjenner du historien bak slottet der borte?",
+  "After02": "⟦1⟧Det er ⟦2⟧Akkalas festningsruiner⟦3⟧. For\nlenge siden, da Hyrule sto på høyden av\nsin makt, bygde de en festning for å\nverne Akkala. Den skulle være\nuinntakelig, ⟦4⟧men under den store\nkatastrofen falt Hyrule slott ... Hæren\nhadde ingen fra kongefamilien til å lede\nseg. Den hadde ikke noe annet valg enn å\ntrekke seg tilbake til festningen og stå\nimot her for siste gang.⟦5⟧⟦6⟧Dessverre satte et samlet\nangrep fra de løpske vokterne også en\nstopper for denne festningen. På sett og\nvis var det her kongeriket Hyrule møtte\nsin undergang.",
+  "After02_2": "⟦1⟧Jeg fikk vite at noen av mine egne\nslektninger døde i det slaget, så jeg\nkom for å be der de falt. Men de gamle\nvokterne er visst fortsatt aktive, så\nhit, men ikke lenger.⟦2⟧⟦3⟧Jeg har i alle fall\naldri hørt om noen andre som har sluppet\nunna en vokters sikte.⟦4⟧Du ser ikke ut som\nen som tar sånne sjanser, men vær\nlikevel på vakt i disse åsene.",
+  "After03": "⟦1⟧Når en ser disse veldige byggverkene og\nde ødelagte byene ... skjønner en\nvirkelig hva vi mistet. ⟦2⟧Jeg skulle\ngjerne sett nærmere på dem, men jeg har\ningen dødsdrift. ⟦3⟧Skal du til festningen,\nmå du være svært forsiktig.",
+  "After01": "⟦1⟧Kanskje jeg har tatt meg vann over hodet ...",
+  "GoodBye00": "⟦1⟧Jeg kom hit for å lete etter denne\nfestningen. ⟦2⟧Tenk at jeg kom så nær, bare\nfor å måtte snu nå ...",
+  "Near00": "⟦1⟧Herfra kommer jeg ikke lenger."
+}

@@ -1,0 +1,14 @@
+{
+  "near00": "⟦1⟧♪En vandrer …♪",
+  "0000": "Zoraenes rike?",
+  "0001": "Nordtårnet?",
+  "0002": "Rutala-elven?",
+  "0003": "Farvel.",
+  "talk00": "⟦1⟧Å …⟦2⟧Så du hørte meg nynne, ja?\n\nJeg er Eryck.⟦3⟧ Jeg reiser rundt i verden\nfor å finne meg selv.\n\n⟦4⟧Nå er jeg på vei til ⟦5⟧zoraenes rike⟦6⟧ …⟦7⟧ men\njeg har gått meg vill. Jeg skulle\nakkurat til å gi opp.\n\nMen så, liksom, ⟦8⟧hørte jeg en stemme …⟦9⟧\nfra ⟦10⟧nordtårnet⟦11⟧ …\n\n⟦12⟧Men å krysse ⟦13⟧Rutala-elven⟦14⟧ ville være så\ngodt som umulig …⟦15⟧",
+  "talk01": "⟦1⟧Hei! Det er deg …⟦2⟧",
+  "talk02": "⟦1⟧Ha det!",
+  "talk03": "⟦1⟧⟦2⟧Zoraenes rike⟦3⟧ er hjemmet til zoraene.⟦4⟧\nDet er en by i ⟦5⟧Lanayru⟦6⟧.\n\nMen det er umulig å krysse ⟦7⟧Rutala-elven⟦8⟧.\n\n⟦9⟧Det er vanskelig å komme seg dit, så jeg\nga rett og slett opp.",
+  "talk04": "⟦1⟧Går du videre nordover herfra, på den\nandre siden av ⟦2⟧Rutala-elven⟦3⟧, ⟦4⟧kan du se\net enormt tårn på motsatt bredd. ⟦5⟧Jeg\nsyntes jeg hørte en stemme fra toppen av\ntårnet.⟦6⟧ Lurer på om noen er der oppe.",
+  "talk05": "⟦1⟧⟦2⟧Rutala-elven⟦3⟧ er den bredeste elven i\n⟦4⟧Lanayru⟦5⟧.\n\nDu ville satt livet på spill om du\nprøvde å svømme over …\n\n⟦6⟧Vil du nord for den, må du tålmodig gå\nhelt til ⟦7⟧Linebeck-øya⟦8⟧ i øst for å komme\nrundt.",
+  "talk06": "⟦1⟧Er det noe annet du vil spørre meg om?⟦2⟧"
+}

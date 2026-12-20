@@ -1,0 +1,20 @@
+{
+  "Enemy_Golem_Junior_Name": "Steintalus",
+  "Enemy_Golem_Junior_PictureBook": "Dette enorme monsteret ser ut som en del\nav berget. Verken sverd eller piler\ntrenger gjennom steinkroppen. En lur\neventyrer klatrer opp og angriper malmen\nsom stikker ut på toppen.",
+  "Enemy_Golem_Middle_Name": "Steintalus (lysstein)",
+  "Enemy_Golem_Middle_PictureBook": "Dette enorme monsteret ser ut som en del\nav berget. Verken sverd eller piler\ntrenger gjennom steinkroppen. En lur\neventyrer klatrer opp og angriper malmen\nsom stikker ut på toppen. Malmen består\nfor det meste av lysstein.",
+  "Enemy_Golem_Senior_Name": "Steintalus (sjelden)",
+  "Enemy_Golem_Senior_PictureBook": "Dette enorme monsteret ser ut som en del\nav berget. Verken sverd eller piler\ntrenger gjennom steinkroppen. En lur\neventyrer klatrer opp og angriper malmen\nsom stikker ut på toppen. Denne\nvarianten har langt mer verdifull malm\nenn en vanlig steintalus.",
+  "Enemy_Golem_Fire_Name": "Ildtalus",
+  "Enemy_Golem_Fire_PictureBook": "Dette enorme monsteret ser ut som\nsmeltet stein. Verken sverd eller piler\ntrenger gjennom den glødende kroppen.\nDen minste berøring kan gi alvorlige\nbrannskader. Klarer du å kjøle ned\nflammene, kan du kanskje klatre opp på\nmonsteret.",
+  "Enemy_Golem_Ice_Name": "Frosttalus",
+  "Enemy_Golem_Ice_PictureBook": "Dette enorme monsteret ser ut som en\nfrossen fjellknaus. Verken sverd eller\npiler trenger gjennom iskroppen. Den\nminste berøring kan gi alvorlige\nfrostskader. Klarer du å smelte islaget,\nkan du kanskje klatre opp på monsteret.",
+  "Enemy_Giant_Junior_PictureBook": "Hinoxen er Hyrules største monster og\nlever mest i skog. Følg nøye med på\nomgivelsene! En hinox kan rive opp hele\ntrær med rota og bruke dem som våpen. Er\ndu fingernem, kan du stjele våpnene som\nhenger rundt halsen på den.",
+  "Enemy_Giant_Middle_Name": "Blå hinox",
+  "Enemy_Giant_Middle_PictureBook": "Hinoxen er Hyrules største monster og\nlever mest i skog. Følg nøye med på\nomgivelsene! En hinox kan rive opp hele\ntrær med rota og bruke dem som våpen.\nLeggskinnene til en blå hinox kan\nbrennes bort. Da er føttene ubeskyttet.\nEr du fingernem, kan du stjele våpnene\nsom henger rundt halsen på den.",
+  "Enemy_Giant_Senior_Name": "Svart hinox",
+  "Enemy_Giant_Senior_PictureBook": "Hinoxen er Hyrules største monster og\nlever mest i skog. Følg nøye med på\nomgivelsene! En hinox kan rive opp hele\ntrær med rota og bruke dem som våpen. En\nsvart hinox har leggskinner av metall\nsom leder strøm svært godt. Er du\nfingernem, kan du stjele våpnene som\nhenger rundt halsen på den.",
+  "Enemy_Giant_Bone_PictureBook": "Skjelettet av en hinox, en enøyd kjempe.\nDet våkner om natten og kan rive opp\nhele trær med rota og bruke dem som\nvåpen, akkurat som en levende hinox.\nSelv når det ser ut til å være beseiret,\nreiser det seg igjen så lenge øyet er\nhelt.",
+  "Enemy_Golem_Fire_R_Name": "Titanisk ildtalus",
+  "Enemy_Golem_Fire_R_PictureBook": "Denne underarten av ildtalus ser ut som\nsmeltet stein. Den lever i lava i mange\når før den kommer opp, enorm av vekst.\nDen er uhyre sterk og avgir så mye varme\nat det alltid er oppvind rundt den. Det\ner med god grunn den kalles en titan."
+}

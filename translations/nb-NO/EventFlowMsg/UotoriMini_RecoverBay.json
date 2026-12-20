@@ -1,0 +1,21 @@
+{
+  "talk00": "⟦1⟧Er du reisende?⟦2⟧\nJeg er fisker her i landsbyen, men i det\nsiste har vi hatt det vanskelig. ⟦3⟧Monstre⟦4⟧\nhar tatt over de beste fiskeplassene.\n\nFør kunne du få god fangst ved\n⟦5⟧Arisstranda⟦6⟧, men nå er du heldig om du\nslipper derfra med livet i behold.",
+  "talk10": "⟦1⟧Du ser ganske tøff ut.⟦2⟧\nTror du at du kunne ordne opp med dem?⟦3⟧",
+  "talk13": "⟦1⟧Du ser ganske tøff ut.⟦2⟧\nTror du at du kunne ordne opp med dem?⟦3⟧",
+  "talk01": "⟦1⟧Så⟦2⟧ hva sier du?⟦3⟧\n\n\nSkal du ta deg av ⟦4⟧monstrene⟦5⟧⟦6⟧⟦7⟧⟦8⟧ som tok over\n⟦9⟧Arisstranda⟦10⟧?⟦11⟧",
+  "talk12": "⟦1⟧Så...⟦2⟧ Hva sier du?⟦3⟧\n\nSkal du ta deg av ⟦4⟧monstrene⟦5⟧⟦6⟧ som tok over\n⟦7⟧Arisstranda⟦8⟧?⟦9⟧",
+  "talk07": "⟦1⟧Strålende.⟦2⟧\n\n\nHusk, stedet heter ⟦3⟧Arisstranda⟦4⟧.⟦5⟧ Det er\nder ⟦6⟧monstrene⟦7⟧ har slått seg ned. Vær på\nvakt.",
+  "talk08": "⟦1⟧Tro meg, jeg skulle gjerne... men jeg\nhar en familie å ta vare på. Jeg kan\nikke sette livet på spill. Om jeg fikk\nbestemme, hadde jeg vært der ute med\nharpunen og tatt meg av monstrene selv.",
+  "talk02": "⟦1⟧Hva venter du på?\nMonstrene er ved ⟦2⟧Arisstranda⟦3⟧.⟦4⟧\nTa tilbake fiskeplassen min!",
+  "talk09": "⟦1⟧Hva venter du på?\nTa tilbake ⟦2⟧Arisstranda⟦3⟧!⟦4⟧\n\nKanskje ⟦5⟧monstrene⟦6⟧ er uoppmerksomme i\ndette regnet.\n",
+  "talk03": "⟦1⟧Heeey! Du tok deg av ⟦2⟧monstrene⟦3⟧ ved\n⟦4⟧Arisstranda⟦5⟧! ⟦6⟧Det er altfor lenge siden\njeg fikk fisk fra de farvannene! Takk,\nvenn. Jeg får vel gi deg dette som takk.",
+  "talk11": "⟦1⟧Jeg kan ikke tro det!⟦2⟧ Du tok deg av\nmonstrene ved ⟦3⟧Arisstranda⟦4⟧! ⟦5⟧Det er så\nlenge siden jeg fikk fisk derfra! Takk,\nvenn. Jeg får vel gi deg dette som takk.",
+  "talk04": "⟦1⟧Kom tilbake når du vil!⟦2⟧\nJeg skal dele dagens fangst med deg.",
+  "talk06": "⟦1⟧Nå går vi og legger oss.⟦2⟧\nKom tilbake i morgen.",
+  "Near00": "Jeg går og legger meg.",
+  "Near02": "Puh ...",
+  "Near03": "Mer regn...",
+  "0000": "Betrakt det som gjort.",
+  "0001": "Hvorfor gjør du det ikke selv?",
+  "0002": "Jeg har allerede gjort det."
+}

@@ -1,0 +1,20 @@
+{
+  "Pa_SubTextMamo_00-T_Text_00": "Pris",
+  "0014": "Pris",
+  "0015": "Arbeidskostnad",
+  "Pa_HaveNum_00-T_Text_00": "Kapasitet",
+  "Pa_HaveNum_00-T_Guide_00": "Legg tilbake",
+  "Pa_HaveNum_00-T_Guide_01": "Legg til",
+  "Pa_ItemName_00-Pa_ParamHeart_00-T_MaxText_00": "Full helbredelse",
+  "T_Text_00": "Nødvendige materialer",
+  "T_Text_01": "Har/trenger",
+  "T_Max_00": "Kan ikke forbedres",
+  "Pa_Porch_00-T_Text_00": "I veska",
+  "Pa_HaveNum_00-T_Guide_02": "Tilbake til spillet",
+  "0000": "Kapasitet",
+  "0001": "Ledig plass",
+  "Pa_HaveNum_00-T_Guide_03": "Legg inn",
+  "0002": "Velg hva du vil legge inn.",
+  "0003": "Du kan legge inn opptil 10 ting per dag.\nDu har nådd grensa for i dag.",
+  "0004": "Grensen nullstilles om:"
+}

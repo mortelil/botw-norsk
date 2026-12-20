@@ -1,0 +1,22 @@
+{
+  "SavedLv1_00": "⟦1⟧Jøss. Det var nære på! ⟦2⟧Godt du dukket\nopp.⟦3⟧ Eh, holder dette som takk?",
+  "SavedLv1_01": "⟦1⟧Der viste du monstrene hvem som bestemmer!",
+  "SavedLv2_00": "⟦1⟧Jøss. Jeg skulle ønske jeg kunne bevege\nmeg som deg!⟦2⟧ Da slapp jeg kanskje å\nkomme i trøbbel med monstre hele tiden\n...",
+  "SavedLv2_01": "⟦1⟧Uten hjelpen din hadde jeg vært ferdig\nnå.⟦2⟧ Takk!⟦3⟧ Det mener jeg!",
+  "SavedLv3_00": "⟦1⟧Jeg skylder deg livet!⟦2⟧ Jeg kan ikke\ntakke deg nok! ⟦3⟧Dette får gjøre nytten\n...",
+  "SavedLv3_01": "⟦1⟧Hvordan BEVEGER du deg slik?! ⟦2⟧Det var\nnesten verdt å bli angrepet for å se\ndet!⟦3⟧ Her, ta dette! Du fortjener det!",
+  "Failed00": "⟦1⟧Bare sand så langt øyet rekker i alle\nretninger, og LIKEVEL greier jeg å støte\npå monstre! Jeg har så elendig flaks.",
+  "Failed01": "⟦1⟧Ptø! Æsj ... Jeg fikk sand i munnen.",
+  "Atacked00": "⟦1⟧Aaaaaah!⟦2⟧ Monstre! ⟦3⟧Noen må gjøre noe!",
+  "Atacked01": "⟦1⟧Jeg nekter å la de monstrene ta livet av\nmeg etter at jeg har kommet helt hit!",
+  "PairFailed00": "⟦1⟧Nei! ⟦2⟧Ikke Jora!⟦3⟧ Så fryktelig ... ⟦4⟧Jeg får vel\nleve for oss begge fra nå av.",
+  "PairFailed01": "⟦1⟧Kanskje jeg i det minste kan redde meg\nselv ...",
+  "PairAtacked00": "⟦1⟧Jeg vil løpe, men jeg kan ikke! Ikke så\nlenge Jora har en sjanse!",
+  "PairAtacked01": "⟦1⟧Du må redde vennen min!",
+  "Guardian00": "⟦1⟧Løp! Fort! En vokter er på vei!",
+  "After00": "⟦1⟧Bare kvinner slipper inn i Gerudobyen.\nHva tror du de gjør der inne hele dagen?\nJeg vedder på at jeg ville blitt en stor\nslager om jeg slapp inn. Den eneste\nmannen i en hel by med damer ...",
+  "Meeting00": "⟦1⟧Går det bra, kompis? ⟦2⟧Kom igjen, gjort er\ngjort. ⟦3⟧Vi er på vei til Gerudobyen! ⟦4⟧Du\nkan til og med gå først!",
+  "Meeting02": "⟦1⟧Du må tulle med meg ...",
+  "GoodBye00": "⟦1⟧Vi er på vei til Gerudobyen, en\nglitrende oase i ørkenen.⟦2⟧⟦3⟧Noen sa at det er en hel by full av\nflotte damer. ⟦4⟧De behandler nok to\nkjekkaser som oss som konger! ⟦5⟧Si meg ...⟦6⟧\nDu er vel ikke misunnelig på planen vår?\n⟦7⟧Synd for deg! ⟦8⟧Ikke stjel ideen vår! ⟦9⟧Vi\nkom på den først! Dessuten, hvilken\nkvinne ville være interessert i en tynn\nstaur som deg?",
+  "Near00": "Er vi gått oss vill?"
+}

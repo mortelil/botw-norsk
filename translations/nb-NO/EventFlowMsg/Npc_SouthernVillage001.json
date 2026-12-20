@@ -1,0 +1,17 @@
+{
+  "Talk01": "⟦1⟧Velkommen!⟦2⟧ Du må være sliten etter den\nlange reisen. Vil du overnatte?",
+  "0000": "Vanlig seng, takk.",
+  "0001": "Jeg tar den myke sengen.",
+  "0007": "Glem det.",
+  "Talk06": "⟦1⟧Hvor lenge vil du hvile?⟦2⟧",
+  "0002": "Til morgenen.",
+  "0003": "Til middagstid.",
+  "0004": "Til kvelden.",
+  "0005": "Glem det.",
+  "Talk02": "⟦1⟧Greit da.⟦2⟧ Sov godt!",
+  "Talk03": "⟦1⟧Jeg skjønner …⟦2⟧\nKom heller og overnatt en annen gang!",
+  "Talk04": "⟦1⟧Du har dessverre ikke nok rupier …⟦2⟧\nKom tilbake når du har det.",
+  "Talk05": "⟦1⟧Sov du godt?⟦2⟧\n\nSom en liten ekstra godbit for at du\novernattet her, kan du gjerne bruke\n⟦3⟧flåten ⟦4⟧ved brygga.⟦5⟧ Kom igjen!",
+  "Talk07": "⟦1⟧En vanlig seng koster ⟦2⟧20 rupier⟦3⟧. Vil du\npleie både kropp og sjel,⟦4⟧ kan jeg tilby\nden myke sengen for ⟦5⟧40 rupier⟦6⟧.⟦7⟧",
+  "Near00": "Velkommen!"
+}

@@ -1,0 +1,14 @@
+{
+  "Talk00": "⟦1⟧*snufs*⟦2⟧",
+  "0000": "Hva er i veien?",
+  "Talk01": "⟦1⟧*snufs*⟦2⟧ Jeg vil … Jeg trenger …⟦3⟧",
+  "0002": "Hva trenger du?",
+  "Talk02": "⟦1⟧Jeg trenger …⟦2⟧grillet⟦3⟧ laks.⟦4⟧",
+  "0004": "Du … hva?",
+  "Talk03": "⟦1⟧Og dessuten …",
+  "Talk04": "⟦1⟧*snufs*⟦2⟧ Det jeg virkelig vil … Det jeg\nvirkelig trenger, er …",
+  "Talk05": "⟦1⟧*snufs* ⟦2⟧Jeg får aldri se ham igjen …",
+  "Henshin00": "⟦1⟧⟦2⟧⟦3⟧heltens liv!⟦4⟧⟦5⟧",
+  "Henshin01": "⟦1⟧⟦2⟧⟦3⟧Forsvinn, min herres fiende!⟦4⟧⟦5⟧",
+  "Near00": "⟦1⟧*snufs*"
+}

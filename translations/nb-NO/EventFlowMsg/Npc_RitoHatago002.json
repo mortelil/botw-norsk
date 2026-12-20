@@ -1,0 +1,19 @@
+{
+  "0000": "Ja, det gjør jeg.",
+  "0001": "Nei, det vet jeg ikke.",
+  "0002": "Hvor er jeg?",
+  "0003": "Ha det.",
+  "talk_00": "⟦1⟧God morgen.⟦2⟧\nTrenger du en seng?⟦3⟧",
+  "talk_01": "⟦1⟧Hei. ⟦2⟧Trenger du en seng?⟦3⟧",
+  "talk_02": "⟦1⟧Du kommer ganske sent. Trenger du en seng?⟦2⟧",
+  "talk_04": "⟦1⟧Vil du bruke stallen,⟦2⟧ må du snakke med\nmesteren ved disken.",
+  "talk_08": "⟦1⟧Å, en kunde. Trenger du en seng?⟦2⟧",
+  "talk_09": "⟦1⟧Å, jeg skjønner …",
+  "talk_10": "⟦1⟧Ha!⟦2⟧ Har du gått deg vill, eller?⟦3⟧\nDette er ⟦4⟧Rito-stallen⟦5⟧.\n\n⟦6⟧Ved disken ute kan vi hjelpe deg med\nhester,⟦7⟧ eller du kan overnatte på\nvertshuset inne. Lurer du på hvorfor vi\nkalte stedet ⟦8⟧Rito-stallen⟦9⟧, så …",
+  "talk_11": "⟦1⟧Jeg skjønner … ⟦2⟧Ha det.",
+  "talk_12": "⟦1⟧Vi tok navnet fra ⟦2⟧ritoene⟦3⟧ som bor der.",
+  "talk_13": "⟦1⟧God morgen.⟦2⟧\nDet ser ut til å bli strålende vær i dag.",
+  "talk_14": "⟦1⟧God morgen.⟦2⟧\nSynd at været er som det er i dag …",
+  "talk_15": "⟦1⟧Ser du det tårnet der borte?",
+  "talk_16": "⟦1⟧Dette er ⟦2⟧Rito-stallen⟦3⟧.\n\nVed disken ute kan vi hjelpe deg med\nhester,⟦4⟧ eller du kan overnatte på\nvertshuset inne. ⟦5⟧Ritoene⟦6⟧ bor i landsbyen\nlike vest herfra.\n\nDerav navnet ⟦7⟧Rito-stallen⟦8⟧."
+}

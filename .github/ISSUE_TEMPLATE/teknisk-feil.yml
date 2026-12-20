@@ -1,0 +1,54 @@
+name: Teknisk feil
+description: Meld fra om en feil i Breath of the Wild på bokmål.
+body:
+  - type: markdown
+    attributes:
+      value: Ikke del spillfiler, originaltekst eller personopplysninger.
+  - type: textarea
+    id: felt0
+    attributes:
+      label: Spillversjon
+    validations:
+      required: true
+  - type: textarea
+    id: felt1
+    attributes:
+      label: Oversettelsesversjon
+    validations:
+      required: true
+  - type: textarea
+    id: felt2
+    attributes:
+      label: Operativsystem
+    validations:
+      required: true
+  - type: textarea
+    id: felt3
+    attributes:
+      label: Kjøremiljø og versjon
+    validations:
+      required: true
+  - type: textarea
+    id: felt4
+    attributes:
+      label: Installasjonsmetode
+    validations:
+      required: true
+  - type: textarea
+    id: felt5
+    attributes:
+      label: Andre aktive modder
+    validations:
+      required: true
+  - type: textarea
+    id: felt6
+    attributes:
+      label: Beskriv problemet
+    validations:
+      required: true
+  - type: textarea
+    id: felt7
+    attributes:
+      label: Slik gjenskapes feilen
+    validations:
+      required: true

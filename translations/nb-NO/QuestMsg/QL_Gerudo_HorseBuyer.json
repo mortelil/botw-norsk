@@ -1,0 +1,5 @@
+{
+  "QL_Gerudo_HorseBuyer_Name": "En hest i passe størrelse",
+  "QL_Gerudo_HorseBuyer_Desc": "På en vei i Gerudo møtte du en reisende\nved navn Zyle. Han har mistet hesten sin\npå turen og er i knipe.\n\nHan tilbyr deg ⟦1⟧300 rupier⟦2⟧ om du\nskaffer ham en hest ... men den må være\n⟦3⟧passe stor⟦4⟧ for en mann av hans\nstørrelse.",
+  "QL_Gerudo_HorseBuyer_Finish": "Zyle mistet hesten sin på reisen. Han\nser ut til å være fornøyd med hesten du\nfant til ham i stedet.\n\nDu solgte ham hesten for ⟦1⟧300\nrupier⟦2⟧."
+}

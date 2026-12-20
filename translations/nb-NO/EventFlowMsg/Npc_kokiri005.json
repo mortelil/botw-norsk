@@ -1,0 +1,17 @@
+{
+  "Npc_kokiri005_Talk000": "⟦1⟧Oi, nå er han endelig her!⟦2⟧\nJeg … ⟦3⟧Jeg har ventet så lenge!",
+  "Npc_kokiri005_Talk010": "⟦1⟧Vær så god, gå til ⟦2⟧sverdet⟦3⟧!",
+  "Npc_kokiri005_After_Demo_Talk000": "⟦1⟧Velkommen, herr helt! ⟦2⟧\nVi er så glade for at du er her!\n\nTrenger du å vite noe om denne skogen,\nkan du bare spørre Maca!\n\nEller du kan klatre opp hit om du vil\nsnakke med ⟦3⟧det store Dekutreet⟦4⟧.⟦5⟧",
+  "Npc_kokiri005_After_Demo_Talk001": "⟦1⟧Trengte du noe annet?⟦2⟧",
+  "Npc_kokiri005_GotMSword_Talk000": "⟦1⟧Å! ⟦2⟧Herr helt! Jeg så deg trekke ut ⟦3⟧sverdet⟦4⟧!\n\n⟦5⟧Vil du vite mer om ⟦6⟧sverdet⟦7⟧, så overlat\ndet til Maca!⟦8⟧",
+  "0000": "Om skogen …",
+  "0001": "Om sverdet …",
+  "0002": "Hvordan kommer jeg meg ut?",
+  "0003": "Ha det.",
+  "Npc_kokiri005_After_Demo_Talk010": "⟦1⟧Høydepunktene her i ⟦2⟧Korokskogen⟦3⟧ er\nselvfølgelig det store Dekutreet og\nsverdets sokkel! ⟦4⟧⟦5⟧⟦6⟧Selv om det store\nDekutreet nok ikke er så glad for å ha\nblitt en turistattraksjon.⟦7⟧⟦8⟧⟦9⟧⟦10⟧Vi har\nvirkelig pyntet opp innsiden av ⟦11⟧det\nstore Dekutreet⟦12⟧ i påvente av at du\nskulle komme. Der finner du et sted å\nhvile og mye annet nyttig!\n\nOg så har vi ⟦13⟧sverdets sokkel⟦14⟧! Der hviler\njo det velkjente ⟦15⟧sverdet som besegler\nmørket⟦16⟧. ⟦17⟧⟦18⟧Sverdets sokkel⟦19⟧ står midt i\nskogen …⟦20⟧⟦21⟧Står du på sokkelen og ser deg\nrundt, kan du få oversikt over de fleste\nstiene i skogen! ⟦22⟧Bønnelampene⟦23⟧ er\nlandemerker. Det lønner seg å bli kjent\nmed dem, så finner du lettere frem. ⟦24⟧Og\ngår du deg vill, kan du alltid vende\ntilbake til ⟦25⟧sverdets sokkel⟦26⟧!",
+  "Npc_kokiri005_After_Demo_Talk020": "⟦1⟧⟦2⟧Sverdet som besegler mørket⟦3⟧ …⟦4⟧ Som bare\ndu skal bære …⟦5⟧ Du har endelig funnet\ndet! Vi jobbet hardt for å sørge for at\ningen andre snublet over det.\n\n⟦6⟧Hvordan likte du Villsskogen?⟦7⟧ Gikk du\ndeg … ⟦8⟧vill?⟦9⟧⟦10⟧Du kom deg jo tydeligvis gjennom,\nsiden du er her!",
+  "Npc_kokiri005_After_Demo_Talk030": "⟦1⟧Du vil ut av skogen?⟦2⟧ Men hvorfor?⟦3⟧ Det er\njo perfekt her!\n\n⟦4⟧Bare tuller! Jeg vet du må dra en dag.\nDu skal jo redde Hyrule!\n\n⟦5⟧Går du østover fra ⟦6⟧sverdets sokkel⟦7⟧, får\ndu et skilt på høyre hånd. ⟦8⟧Gå opp bakken\npå høyre side av skiltet, så ser du et\n⟦9⟧jutultre⟦10⟧.\n\nGår du inn i munnen på treet, blir du\n*svusj* ført til inngangen til skogen.\n⟦11⟧Vi ordnet det slik fordi selv vi koroker\nhelst slipper å gå gjennom Villsskogen.",
+  "Npc_kokiri005_After_Demo_Talk040": "⟦1⟧Er det noe du lurer på om skogen, så\nspør Maca!",
+  "Npc_kokiri005_GotMSword_Talk010": "⟦1⟧Sverdet som besegler mørket … Vil du\nvite mer om ⟦2⟧mestersverdet⟦3⟧? Vel,\n⟦4⟧mestersverdet⟦5⟧ er et helt spesielt våpen,\nmen det kan miste kraften om du bruker\ndet for mye. Skjer det, ⟦6⟧må du ikke få\npanikk. Bare vent til kraften vender\ntilbake. Jeg ville nok ikke brukt det\ntil småting som å åpne flasker eller\nbokser. Bare til å bekjempe det onde og\nslikt. ⟦7⟧Det store Dekutreet kan fortelle\ndeg mer.",
+  "Near01": "⟦1⟧Overlat det til Maca!"
+}

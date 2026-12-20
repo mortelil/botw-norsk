@@ -1,0 +1,23 @@
+{
+  "SavedLv1_00": "⟦1⟧Det var snilt av deg. ⟦2⟧Her, noe for bryet.",
+  "SavedLv1_01": "⟦1⟧Takk for hjelpen der borte!",
+  "SavedLv2_00": "⟦1⟧Det holdt på å gå galt der.⟦2⟧\nTakk for at du reddet meg!",
+  "SavedLv2_01": "⟦1⟧Hvor hadde jeg vært nå om du ikke hadde\nkommet forbi? ⟦2⟧Et dårlig sted, det er\ni hvert fall sikkert. ⟦3⟧⟦4⟧Du burde få denne.",
+  "SavedLv3_00": "⟦1⟧De monstrene bød til og med søsteren min\npå kamp, og hun er slett ikke dårlig!⟦2⟧\nVil du ha denne som takk?",
+  "SavedLv3_01": "⟦1⟧Hvordan klarte du det?! ⟦2⟧Nei, forresten,\nikke svar. ⟦3⟧Jeg burde takke deg, ikke\nforhøre deg.",
+  "Failed00": "⟦1⟧Jeg var helt ubrukelig mot dem.\nKanskje jeg burde ha spilt død ...",
+  "Failed01": "⟦1⟧Au ... ⟦2⟧Å dra på skattejakt her ute\nvar vel som å be om trøbbel?",
+  "Atacked00": "⟦1⟧Gah! ⟦2⟧Hvorfor skjer dette med meg?!",
+  "Atacked01": "⟦1⟧De skal få en kamp de aldri glemmer!",
+  "PairFailed00": "⟦1⟧Å nei ... Ikke Mina ...",
+  "PairFailed01": "⟦1⟧Mina! Dette skal de få betale for!",
+  "PairAtacked00": "⟦1⟧Monstrene er ikke ferdige med Mina ennå!\n⟦2⟧Hjelp henne!",
+  "PairAtacked01": "⟦1⟧Vær så snill, du må gjøre noe\nfor søsteren min!",
+  "Guardian00": "⟦1⟧Å nei ... En vokter! ⟦2⟧Nå er vi alle\ni trøbbel!",
+  "After00": "⟦1⟧Takk Hylia for at Mina er trygg. ⟦2⟧Jeg visste\nat det ikke var lurt å dra på skattejakt\ni disse traktene.",
+  "Meeting00": "⟦1⟧Uff ... ⟦2⟧Familien ...",
+  "Meeting02": "⟦1⟧La meg gjøre én ting klart. Alle skatter\nher tilhører oss. ⟦2⟧Så ikke gå og snok\nrundt. Ikke at noen ved sine fulle fem\nville ha lett etter skatter her i\nutgangspunktet. ⟦3⟧Men sier søsteren min at\nvi skal lete her, så leter vi her.⟦4⟧ Selv\nom jeg helst ville gått hjem ...",
+  "GoodBye00": "⟦1⟧Vi må virkelig komme oss i sikkerhet.",
+  "Near00": "⟦1⟧Jeg er reddet!",
+  "Near01": "Beklager det."
+}

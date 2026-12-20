@@ -1,0 +1,18 @@
+{
+  "Talk00": "⟦1⟧Vil du bruke kokegryta?⟦2⟧",
+  "0000": "Gryta?",
+  "0001": "Jeg står over.",
+  "Talk01": "⟦1⟧Vi serverer ikke mat på stallen.⟦2⟧ Bruk\ngjerne denne gryta.",
+  "Talk02": "⟦1⟧Snakk med mesteren vår, Embry, om du\ntrenger noe, ⟦2⟧og spør lærlingen Trott om\nveien.",
+  "Talk03": "⟦1⟧Du blir våt av å stå ute.⟦2⟧ Søk gjerne ly\npå stallen.",
+  "Talk04": "⟦1⟧Gryta kan ikke brukes i dette regnet …⟦2⟧\nHvorfor ikke bli her i natt?",
+  "Talk05": "⟦1⟧Hæ?⟦2⟧ Det er sent. Vi kan snakke senere.",
+  "Talk06": "⟦1⟧Grønnsaker er sunt, og så er de så gode.⟦2⟧\nMmm …",
+  "Near00": "Sånn da …",
+  "Near01": "⟦1⟧Middagstid!",
+  "Near02": "⟦1⟧Spis nå.",
+  "Near_RunRain00": "Vil ikke …",
+  "Near_RunRain01": "Regn, ja …",
+  "Near_Sleep00": "Snork … snork …",
+  "Near_Sleep01": "⟦1⟧Jeg forsov meg …"
+}

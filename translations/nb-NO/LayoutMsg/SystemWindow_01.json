@@ -1,0 +1,19 @@
+{
+  "Pa_BtnL_01-T_Btn_00": "Avbryt",
+  "0000": "Velg lagringsfil.",
+  "0001": "Vil du opprette nye lagringsdata?",
+  "0002": "Vil du overskrive disse lagringsdataene?",
+  "0003": "Last inn",
+  "0004": "Velg lagringsdataene du vil laste inn.",
+  "0005": "Vil du laste inn lagringsdata? All\nframgang som ikke er lagret, går tapt.",
+  "0006": "Vil du laste inn lagringsdata?",
+  "0008": "Vil du lagre framgangen din?",
+  "0009": "Lagre",
+  "T_AutoSave_00": "Automatisk lagring",
+  "TextBox_01": "Lagrer",
+  "Pa_GuideB_00-T_Guide_00": "Avbryt",
+  "Pa_File_00-T_AutoSave_00": "Automatisk lagring",
+  "T_SaveFinish_00": "Framgangen er lagret.",
+  "T_DummyText_00": "Mestermodus",
+  "T_Text_02": "I mestermodus har du to lagringsfiler.\nDen ene brukes til automatisk lagring."
+}

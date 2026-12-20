@@ -1,0 +1,23 @@
+{
+  "SavedLv1_00": "⟦1⟧Jøss, du har litt av et slag i deg, kompis.\nDet står det respekt av.",
+  "SavedLv1_01": "⟦1⟧Godt jobbet, kompis. Du reddet skinnet vårt.",
+  "SavedLv2_00": "⟦1⟧Jøss, det var litt av en kraftprøve.\nVi bør nok komme oss dit vi skal før\ndu slår oss i kappløpet!",
+  "SavedLv2_01": "⟦1⟧Flott redning, kompis! Fortsett slik!",
+  "SavedLv3_00": "⟦1⟧Et øyeblikk så jeg hele livet passere i\nrevy. ⟦2⟧Men takket være deg er trøbbelet over!",
+  "SavedLv3_01": "⟦1⟧Hvor lærte du å gjøre DÉT?!⟦2⟧\nOg enda viktigere, kan du lære meg?\n⟦3⟧Her, du kan få denne!",
+  "Failed00": "⟦1⟧Jeg er sikker på at de sa at selv\nmonstre ikke tålte heten i denne\nørkenen, men de er jo overalt! Tror du\ndet skyldes alt det underlige som har\nskjedd i det siste?",
+  "Failed01": "⟦1⟧Aaaaah! Neeei! Jeg er for pen til å dø!",
+  "Atacked01": "⟦1⟧Puh ... Jeg holdt på å dø.\nEller verre, få arr!",
+  "Atacked00": "⟦1⟧Hvorfor er det egentlig monstre her?!⟦2⟧\nSkyldes det alt det underlige som skjer\noveralt?",
+  "PairFailed00": "⟦1⟧Dillie ... Ikke dø fra meg, kompis ...",
+  "PairFailed01": "⟦1⟧De kan ikke ta Dillie! Det kan de bare ikke!",
+  "PairAtacked00": "⟦1⟧Hjelp! Kompisen min slåss fortsatt med\nmonstrene!",
+  "PairAtacked01": "⟦1⟧Det går bra med meg! Hjelp Dillie!",
+  "Guardian00": "⟦1⟧Løp! En vokter kommer!",
+  "After00": "⟦1⟧Nå drar vi til Gerudobyen med stil!⟦2⟧\nJeg vil jo ikke skuffe min fremtidige kone\nved å komme for sent!",
+  "Meeting00": "⟦1⟧Er det jeg som skal vise vei?!⟦2⟧ Hva?!⟦3⟧ Når\nbestemte vi det?",
+  "Meeting02": "⟦1⟧Vi er på vei til Gerudobyen. ⟦2⟧\nMen først må vi komme oss ut av denne\nenorme ørkenen.\n⟦3⟧Dillie kjenner veien, så det går nok bra.\n⟦4⟧Når vi kommer frem, blir vi stjerner!",
+  "Meeting03": "⟦1⟧Øh, jeg trodde du visste veien.⟦2⟧ Jeg\nfulgte jo bare etter deg, ikke sant?⟦3⟧ Oi\nda ...",
+  "GoodBye00": "⟦1⟧Gerudobyen, her kommer vi! Vi er unge,\nvi er single, og vi er på vei til en by\nfull av damer! ⟦2⟧De ville nok falt for\nsverdkunsten din, kompis. Synd med det\nansiktet, da.",
+  "Near00": "⟦1⟧Hvor ER den byen?"
+}

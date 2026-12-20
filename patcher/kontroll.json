@@ -1,0 +1,13 @@
+{
+  "total": {
+    "ActorType": 3293,
+    "DemoMsg": 1482,
+    "EventFlowMsg": 19479,
+    "LayoutMsg": 1156,
+    "QuestMsg": 759,
+    "ShoutMsg": 305,
+    "StaticMsg": 4471,
+    "Tips": 172
+  },
+  "skjema": "d441237d826f13d4bf7674542d5d9fd8b74f837ebba3f33f245a7930e1c54597"
+}

@@ -1,0 +1,23 @@
+{
+  "Npc_Kokiri008_Talk000": "⟦1⟧Hæ?⟦2⟧\nDu ...⟦3⟧\nKan det være?!\n⟦4⟧Du er herr Helt! Herr Helt er her!\n\n⟦5⟧Soppen på hodet mitt spratt plutselig ut\ni dag, så jeg skjønte at noe var på\nferde! ⟦6⟧Den forutsa at du kom!⟦7⟧⟦8⟧ ... tror\njeg.",
+  "Npc_Kokiri008_Talk001": "⟦1⟧Så da...⟦2⟧ Nå venter ⟦3⟧korokprøvene⟦4⟧!\n\n\n⟦5⟧Vent...⟦6⟧ Du har jo ikke engang rørt\n⟦7⟧sverdet⟦8⟧ ennå! Hva venter du på?!\n\nDu må gå til ⟦9⟧sverdet⟦10⟧ først!⟦11⟧Jeg skal\nfortelle deg alt om ⟦12⟧korokprøvene⟦13⟧ når du\nhar ordnet det!",
+  "Npc_Kokiri008_Talk002": "⟦1⟧Først må du gå til ⟦2⟧sverdet⟦3⟧!",
+  "Npc_Kokiri008_Talk500": "⟦1⟧De tre ⟦2⟧prøvene⟦3⟧ er faktisk ikke de eneste\nvi har gjort i stand til deg.\n\nDet finnes også skjulte ⟦4⟧Hyrules gåter⟦5⟧.\nHar du funnet dem ennå?⟦6⟧⟦7⟧",
+  "0000": "Jeg fant dem.",
+  "0001": "Ikke ennå.",
+  "Npc_Kokiri008_Talk501": "⟦1⟧Hva?!⟦2⟧\nFant du dem allerede?!\n\nDa har jeg ikke mer å lære deg ...\n\nJeg kunne riktignok lære deg å dyrke\nsopp på hodet.\n\n⟦3⟧Men jeg er usikker på om det ville være\ntil særlig nytte ...",
+  "Npc_Kokiri008_Talk502": "⟦1⟧I så fall må du klatre helt opp på Det\nstore deku-treet.\n\nDen siste ⟦2⟧prøven⟦3⟧, som ingen ennå har\nfullført, venter deg der!",
+  "Npc_Kokiri008_Talk503": "⟦1⟧Hva?\n\n\nDu har jo ikke trukket ut Mestersverdet\nder borte! Gjør det som trengs for å\ntrekke det ut! Det er den eneste måten\ndet store Dekutreet og vi koroker kan\nføle oss trygge på!",
+  "Npc_Kokiri008_Talk504": "⟦1⟧Klatre til toppen av det store Dekutreet\nog møt den største prøven!",
+  "Npc_Kokiri008_Talk600": "⟦1⟧Jeg fikk æren av å se deg trekke ut\nMestersverdet!",
+  "Npc_Kokiri008_Talk601": "⟦1⟧Jeg har ingen flere prøver til deg!\nDra! Gjenopprett freden i Hyrule!",
+  "Npc_Kokiri008_Talk602": "⟦1⟧Dra nå!\nVi skal heie på deg fra dypet av skogen!",
+  "TerrorSword": "Hjeeeelp!",
+  "TerrorArrow": "Jeg har følelser, skal du vite!",
+  "TerrorBomb": "Aaah! Aaah!",
+  "TerrorExplosion": "For en voldsomhet!",
+  "TerrorImpulse": "Hva?!",
+  "TerrorFire": "Jeg kommer til å brenne!",
+  "TerrorInsect": "Jeg har ikke noe pollen!",
+  "TerrorHorse": "Den er enorm!"
+}

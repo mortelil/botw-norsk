@@ -1,0 +1,17 @@
+{
+  "near01": "Materialer påkrevd.",
+  "near02": "Systemene er klare.",
+  "near03": "Optimale forhold.",
+  "0002": "Gjennomfør bytte.",
+  "0003": "Endre bytte.",
+  "talk00": "⟦1⟧Hallo, *zzzt*, ⟦2⟧FamiliarNameMissing!⟦3⟧\nVelkommen!",
+  "talk01": "Legg inn materialer og rupi.⟦1⟧\nMotta eldgamle gjenstander i bytte.",
+  "talk02": "⟦1⟧Takk for besøket.⟦2⟧ Kom igjen, *bwop*,⟦3⟧\nFamiliarNameMissing!",
+  "talk03": "⟦1⟧Bytte til ⟦2⟧?⟦3⟧",
+  "talk04": "Bytter ... ⟦1⟧⟦2⟧*beeeeeep bip*⟦3⟧⟦4⟧\nBytter ... ⟦5⟧⟦6⟧*beeeeeep bip*⟦7⟧",
+  "talk05": "⟦1⟧⟦2⟧Resultatene er klare.⟦3⟧\n*bweep* ⟦4⟧",
+  "talk06": "⟦1⟧Ikke nok materialer til å gjennomføre\nbyttet.",
+  "talk07": "⟦1⟧Ikke nok rupi til å gjennomføre byttet.",
+  "talk08": "⟦1⟧Ikke plass i beholdningen.",
+  "talk10": "Hei hei, *bip*,⟦1⟧ FamiliarNameMissing!"
+}
