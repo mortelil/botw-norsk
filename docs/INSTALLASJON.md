@@ -1,10 +1,10 @@
-# Installasjon · Breath of the Wild v0.1.0
+# Installer norsk i The Legend of Zelda: Breath of the Wild
 
-Bygg kontrollert med Breath of the Wild 1.9.0 for Nintendo Switch og filene fra Savage Wind 0.7.1-beta.1 nightly i et Linux-miljø på SteamOS. Selve spillet er ikke prøvekjørt med denne utgaven. Wii U, Cemu og direkte installasjon på Switch er ikke støttet her. Arkivet inneholder EX-tekster. Ingen DLC følger med, og tilleggene er ikke testet separat.
+Bruk Savage Wind · Switch 1.9.0. Denne pakken passer ikke til Wii U eller Cemu.
 
 ## Før du begynner
 
-Bruk din egen lovlig anskaffede spillkopi. Du trenger Python 3.10 eller nyere. Sjekk i terminalen med `python3 --version`. På SteamOS kan du bruke skrivebordsmodus og en terminal i et Linux-miljø som har tilgang til spillmappa. Bygget er testet i Distrobox på SteamOS. Windows og selve Steam Deck-maskinvaren er ikke verifisert.
+Bruk din egen lovlig anskaffede spillkopi. Du trenger Python 3.10 eller nyere. Sjekk i terminalen med `python3 --version`. På SteamOS kan du bruke skrivebordsmodus og en terminal i et Linux-miljø som har tilgang til spillmappa.
 
 ## Lag modden
 
@@ -22,8 +22,8 @@ python3 patcher/norsk.py "/sti/til/romfs"
 7. Sjekk at du nå har `mods/Norsk/romfs/Pack/Bootup_USen.pack`. Unngå dobbelt mappenavn. Aktiver Norsk i modmenyen, velg amerikansk engelsk og start på nytt.
 8. Åpne utstyrsmenyen og les en gjenstandsbeskrivelse. Se etter norsk tekst og riktige bokstaver. Ved problemer, slå av andre tekstmodder og prøv igjen.
 
-## Oppdater eller fjern
+## Fjern oversettelsen
 
-Bygg hver ny versjon i en ny mappe med de uendrede originalene. Flytt gammel `Norsk` ut av mods-mappa mens spillet er lukket og kopier inn den nye. Behold den gamle til du har prøvd den nye. Slå av modden eller flytt den ut og start på nytt for å gå tilbake. La spillfiler og lagrede spill ligge urørt.
+Lukk spillet og flytt `Norsk` ut av `mods`. Start spillet på nytt.
 
 [Hjelp og konflikter](https://github.com/mortelil/botw-norsk/blob/main/docs/FEILSOKING.md)
